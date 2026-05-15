@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Books Page</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="frame-shell">
+    <div class="card" style="margin-bottom: 12px;">
+      <h1>Books</h1>
+      <p>Choose a book from the left side.</p>
+      <a class="button-link" href="index.html">Back home</a>
+    </div>
+
+    <section class="frame-grid">
+      <div class="frame-card">
+        <iframe id="navFrame" title="Book navigation" src="books-nav.html"></iframe>
+      </div>
+      <div class="frame-card">
+        <iframe id="contentFrame" title="Book details" src="books-content.html"></iframe>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

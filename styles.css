@@ -1,0 +1,179 @@
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --text: #111111;
+  --muted: #54616a;
+  --accent: #0b64c7;
+  --border: #d9e1e8;
+  --nav-bg: #f0f5fb;
+  --content-bg: #ffffff;
+  --nav-text: #0b3a66;
+  --heading-font: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.landing-shell a,
+.frame-shell a {
+  color: var(--accent);
+}
+
+body {
+  padding: 16px;
+}
+
+.home-shell,
+.frame-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card,
+.panel,
+.page-card,
+.frame-card,
+.content-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+
+.button-link,
+.book-button {
+  display: inline-block;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+  text-decoration: none;
+  font: inherit;
+}
+
+.book-button.active {
+  background: #e9e9e9;
+}
+
+.frame-grid,
+.details-layout {
+  display: grid;
+  gap: 12px;
+}
+
+.frame-grid {
+  grid-template-columns: 260px 1fr;
+}
+
+.details-layout {
+  grid-template-columns: 1fr 1fr;
+}
+
+.frame-card {
+  padding: 0;
+  min-height: 500px;
+}
+
+.frame-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  border: 0;
+  display: block;
+}
+
+.book-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.book-list button {
+  width: 100%;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .frame-grid,
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Subtle visual polish for frames and controls */
+.frame-card iframe {
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(15, 30, 45, 0.06);
+  background: var(--content-bg);
+}
+
+.book-button {
+  border-radius: 4px;
+  border-color: var(--border);
+  color: var(--nav-text);
+}
+
+.book-button:hover {
+  background: rgba(11,100,199,0.06);
+}
+
+.book-button.active {
+  background: rgba(11,100,199,0.12);
+  border-color: rgba(11,100,199,0.18);
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+  color: var(--text);
+  margin: 0 0 8px 0;
+}
+  }
+
+  .book-button:hover {
+    background: rgba(11,100,199,0.06);
+  }
+
+  .book-button.active {
+    background: rgba(11,100,199,0.12);
+    border-color: rgba(11,100,199,0.18);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--text);
+    margin: 0 0 8px 0;
+  }
+
+  .book-list {
+    margin: 12px 0 0;
+    padding-left: 18px;
+  }
+
+  .book-list button {
+    width: 100%;
+    text-align: left;
+  }
+
+  @media (max-width: 700px) {
+    .frame-grid,
+    .details-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+}

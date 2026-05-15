@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book navigation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="panel">
+    <h2>Book List</h2>
+    <p>Select a book.</p>
+    <ul class="book-list">
+      <li><button class="book-button active" data-book-id="alchemist" type="button" onclick="window.parent.loadBook('alchemist')">The Alchemist</button></li>
+      <li><button class="book-button" data-book-id="mockingbird" type="button" onclick="window.parent.loadBook('mockingbird')">To Kill a Mockingbird</button></li>
+      <li><button class="book-button" data-book-id="nineteenEightyFour" type="button" onclick="window.parent.loadBook('nineteenEightyFour')">1984</button></li>
+      <li><button class="book-button" data-book-id="prideAndPrejudice" type="button" onclick="window.parent.loadBook('prideAndPrejudice')">Pride and Prejudice</button></li>
+      <li><button class="book-button" data-book-id="hobbit" type="button" onclick="window.parent.loadBook('hobbit')">The Hobbit</button></li>
+    </ul>
+  </section>
+</body>
+</html>
